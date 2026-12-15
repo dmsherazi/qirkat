@@ -5,8 +5,8 @@
 <h1 align="center">Qirkat</h1>
 
 <p align="center">
-  <b>Two traditional board games, for two players on one phone or one against the computer.</b><br>
-  Put the phone flat between you and play face to face. No ads.
+  <b>Three traditional board games for one phone: 12 Beads, Lions &amp; Sheep, and Ludo.</b><br>
+  Put the phone flat between you and play face to face, or play the computer. No ads.
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/screens.png" alt="Qirkat screens: the two games, Lions and Sheep, 12 Beads in chalk, and a game against the computer on the wooden board">
+  <img src="assets/screens.png" alt="Qirkat screens: the three games, Ludo for four, Lions and Sheep, and 12 Beads in chalk">
 </p>
 
 ## The games
@@ -23,13 +23,15 @@
 
 **Lions & Sheep** (sher bakri). Two lions against twenty sheep. A lion eats a sheep by jumping over it, one jump a turn. The sheep try to trap both lions.
 
+**Ludo.** Two to four players, and the computer can take any seat. House rules: cut at least one piece before you can go home, pairs are safe but don't block the way, and three sixes in a row lose your turn.
+
 ## Why you'll like it
 
 - **Made for sitting together.** Each player has their own side of the screen, the right way up.
 - **Nobody to play with?** Play against the computer: Easy, Medium or Hard.
-- **Learn in a minute.** A short lesson for each game, and the full rules inside the app.
+- **Learn in a minute.** Short lessons for 12 Beads and Lions & Sheep, and the full rules of every game inside the app.
 - **Three boards.** Painted, chalk on the ground, and wood and stone.
-- **Pick up where you left off.** Your game is saved after every move.
+- **Pick up where you left off.** Your game is saved after every move and every roll.
 - **Plays offline.** The internet is only used to check for a new version. Nothing about you is collected.
 
 ## Install
@@ -44,4 +46,4 @@ Needs Android 7 or newer. New versions show up in the app and install over the o
 
 ## Coming next
 
-Ludo, and more languages.
+More languages.
