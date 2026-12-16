@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/screens.png" alt="Qirkat screens: the three games, Ludo, Lions and Sheep, and 12 Beads in chalk">
+  <img src="assets/screens.png" alt="Qirkat screens: the home page, the pictures to choose from, and a won game of Ludo in two themes">
 </p>
 
 ## The games
@@ -31,10 +31,12 @@
 - **Far apart?** Play online. Start a game, send the five-letter code or the link, and the others join. Just type a name; there's no account to make.
 - **Nobody to play with?** Play against the computer: Easy, Medium or Hard.
 - **Learn in a minute.** Short lessons for 12 Beads and Lions & Sheep, and the full rules of every game inside the app.
-- **Three boards.** Painted, chalk on the ground, and wood and stone.
+- **Four themes.** Mela, Garden, Royal and Chalk change the whole app.
+- **A face for everyone.** Choose one of 24 pictures. The others see it when you play online.
+- **Your numbers.** Games, wins and your best run, for each game.
 - **Pick up where you left off.** Your game is saved after every move and every roll.
 - **Plays offline too.** The internet is only needed for online games and to check for a new version.
-- **Private.** Nothing is collected unless you play online. Then your name and your moves go to the game server so the others can see them, and they're deleted 7 days after the last move.
+- **Private.** Nothing is collected unless you play online. Then your name, picture and moves go to the game server so the others can see them, and they're deleted 7 days after the last move.
 
 ## Install
 
