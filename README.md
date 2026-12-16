@@ -5,8 +5,8 @@
 <h1 align="center">Qirkat</h1>
 
 <p align="center">
-  <b>Three traditional board games for one phone: 12 Beads, Lions &amp; Sheep, and Ludo.</b><br>
-  Put the phone flat between you and play face to face, or play the computer. No ads.
+  <b>Three traditional board games: 12 Beads, Lions &amp; Sheep, and Ludo.</b><br>
+  Play face to face on one phone, online with friends and family, or against the computer. No ads.
 </p>
 
 <p align="center">
@@ -28,11 +28,13 @@
 ## Why you'll like it
 
 - **Made for sitting together.** Each player has their own side of the screen, the right way up.
+- **Far apart?** Play online. Start a game, send the five-letter code or the link, and the others join. Just type a name; there's no account to make.
 - **Nobody to play with?** Play against the computer: Easy, Medium or Hard.
 - **Learn in a minute.** Short lessons for 12 Beads and Lions & Sheep, and the full rules of every game inside the app.
 - **Three boards.** Painted, chalk on the ground, and wood and stone.
 - **Pick up where you left off.** Your game is saved after every move and every roll.
-- **Plays offline.** The internet is only used to check for a new version. Nothing about you is collected.
+- **Plays offline too.** The internet is only needed for online games and to check for a new version.
+- **Private.** Nothing is collected unless you play online. Then your name and your moves go to the game server so the others can see them, and they're deleted 7 days after the last move.
 
 ## Install
 
@@ -46,4 +48,4 @@ Needs Android 7 or newer. New versions show up in the app and install over the o
 
 ## Coming next
 
-More languages.
+More languages, and signing in to keep a list of friends and invite them.
