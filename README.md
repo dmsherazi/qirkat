@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/screens.png" alt="Qirkat screens: the three games, Ludo for four, Lions and Sheep, and 12 Beads in chalk">
+  <img src="assets/screens.png" alt="Qirkat screens: the three games, Ludo, Lions and Sheep, and 12 Beads in chalk">
 </p>
 
 ## The games
