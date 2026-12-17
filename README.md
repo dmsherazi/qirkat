@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/logo.png" width="128" alt="Qirkat logo">
+  <img src="assets/logo.png" width="128" alt="Ludo Nights logo">
 </p>
 
-<h1 align="center">Qirkat</h1>
+<h1 align="center">Ludo Nights</h1>
 
 <p align="center">
-  <b>Three traditional board games: 12 Beads, Lions &amp; Sheep, and Ludo.</b><br>
+  <b>Ludo, with 12 Beads and Lions &amp; Sheep beside it.</b><br>
   Play face to face on one phone, online with friends and family, or against the computer. No ads.
 </p>
 
@@ -14,16 +14,16 @@
 </p>
 
 <p align="center">
-  <img src="assets/screens.png" alt="Qirkat screens: the home page, the pictures to choose from, and a won game of Ludo in two themes">
+  <img src="assets/screens.png" alt="Ludo Nights screens: the home page, a game of Ludo, the dice to choose from, and a won game">
 </p>
 
 ## The games
 
+**Ludo.** Two to four players, and the computer can take any seat. House rules: cut at least one piece before you can go home, pairs are safe but don't block the way, and three sixes in a row lose your turn.
+
 **12 Beads** (bara goti). Twelve beads each. Jump over the other player's beads to take them, and keep jumping while you can.
 
 **Lions & Sheep** (sher bakri). Two lions against twenty sheep. A lion eats a sheep by jumping over it, one jump a turn. The sheep try to trap both lions.
-
-**Ludo.** Two to four players, and the computer can take any seat. House rules: cut at least one piece before you can go home, pairs are safe but don't block the way, and three sixes in a row lose your turn.
 
 ## Why you'll like it
 
@@ -31,8 +31,10 @@
 - **Far apart?** Play online. Start a game, send the five-letter code or the link, and the others join. Just type a name; there's no account to make.
 - **Nobody to play with?** Play against the computer: Easy, Medium or Hard.
 - **Learn in a minute.** Short lessons for 12 Beads and Lions & Sheep, and the full rules of every game inside the app.
-- **Four themes.** Mela, Garden, Royal and Chalk change the whole app.
-- **A face for everyone.** Choose one of 24 pictures. The others see it when you play online.
+- **28 sets of dice.** Crystal, metal, stone, truck art, ajrak and more. They tumble and bounce, and each kind has its own sound. Every set rolls just as fairly.
+- **Six looks.** City night, Garden, Royal, Chalk, Desert and Ocean change the whole app.
+- **A face for everyone.** Choose one of 32 pictures and a frame, or use your own photo. Your photo never leaves your phone; in online games the others see the drawn picture.
+- **Set it up your way.** Loudness, dice sound, speed, bigger text, signs on the pieces if some colours look alike, and less movement.
 - **Your numbers.** Games, wins and your best run, for each game.
 - **Pick up where you left off.** Your game is saved after every move and every roll.
 - **Plays offline too.** The internet is only needed for online games and to check for a new version.
@@ -41,13 +43,13 @@
 ## Install
 
 1. Open the [latest release](https://github.com/dmsherazi/qirkat/releases/latest) on your phone.
-2. Download the **`Qirkat-….apk`** file and open it.
+2. Download the **`LudoNights-….apk`** file and open it.
 3. If Android asks, allow installing from your browser or Files app.
 4. If Play Protect warns about an unknown app, tap **More details → Install anyway**.
-   (Qirkat isn't on Google Play yet, which is why Android asks.)
+   (Ludo Nights isn't on Google Play yet, which is why Android asks.)
 
-Needs Android 7 or newer. New versions show up in the app and install over the old one; your games stay.
+Needs Android 7 or newer. New versions show up in the app and install over the old one; your games stay. The app was called Qirkat up to version 1.4.
 
 ## Coming next
 
-More languages, and signing in to keep a list of friends and invite them.
+Friends you can invite, chat with stickers and ready phrases, and more languages.
