@@ -32,6 +32,7 @@
 - **Friends and chat.** Add friends and family by their friend code or a link. See who has the app open, chat with words, stickers and ready phrases, and invite them straight to your table. Block and report are in every chat.
 - **Stickers at the table.** Send a sticker or a phrase during an online game. Don't want them? Switch other people's off in Settings.
 - **Your turn, clearly.** Online, a clock runs round the player's name. If nobody rolls in time, the dice roll by themselves, and if nobody moves, the computer does.
+- **Two against two.** Play Ludo in teams, green and blue against yellow and red, on one phone, against the computer or online. Partners never cut each other, and once your pieces are home you move your partner's.
 - **Nobody to play with?** Play against the computer: Easy, Medium or Hard.
 - **Learn in a minute.** Short lessons for 12 Beads and Lions & Sheep, and the full rules of every game inside the app.
 - **28 sets of dice.** Crystal, metal, stone, truck art, ajrak and more. They tumble and bounce, and each kind sounds like what it's made of: wood knocks, metal rings, crystal tinkles. Every set rolls just as fairly.
@@ -57,4 +58,4 @@ Needs Android 7 or newer. New versions show up in the app and install over the o
 
 ## Coming next
 
-Team games (two against two), quick games with whoever is online, sign in with Google to keep your friends on a new phone, and more languages.
+Quick games with whoever is online, sign in with Google to keep your friends on a new phone, and more languages.
