@@ -29,6 +29,8 @@
 
 - **Made for sitting together.** Each player has their own side of the screen, the right way up.
 - **Far apart?** Play online. Start a game, send the five-letter code or the link, and the others join. Just type a name; there's no account to make.
+- **Friends and chat.** Add friends and family by their friend code or a link. See who has the app open, chat with words, stickers and ready phrases, and invite them straight to your table. Block and report are in every chat.
+- **Stickers at the table.** Send a sticker or a phrase during an online game. Don't want them? Switch other people's off in Settings.
 - **Nobody to play with?** Play against the computer: Easy, Medium or Hard.
 - **Learn in a minute.** Short lessons for 12 Beads and Lions & Sheep, and the full rules of every game inside the app.
 - **28 sets of dice.** Crystal, metal, stone, truck art, ajrak and more. They tumble and bounce, and each kind has its own sound. Every set rolls just as fairly.
@@ -38,7 +40,7 @@
 - **Your numbers.** Games, wins and your best run, for each game.
 - **Pick up where you left off.** Your game is saved after every move and every roll.
 - **Plays offline too.** The internet is only needed for online games and to check for a new version.
-- **Private.** Nothing is collected unless you play online. Then your name, picture and moves go to the game server so the others can see them, and they're deleted 7 days after the last move.
+- **Private.** Nothing is collected unless you play online. Then your name, picture and moves go to the game server so the others can see them, and they're deleted 7 days after the last move. Friends see only your name, picture and friend code, chats are kept for 30 days, and you can delete your account in Settings.
 
 ## Install
 
@@ -52,4 +54,4 @@ Needs Android 7 or newer. New versions show up in the app and install over the o
 
 ## Coming next
 
-Friends you can invite, chat with stickers and ready phrases, and more languages.
+Sign in with Google to keep your friends on a new phone, notices while the app is closed, and more languages.
