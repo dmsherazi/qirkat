@@ -31,6 +31,7 @@
 - **Far apart?** Play online. Start a game, send the five-letter code or the link, and the others join. Just type a name; there's no account to make.
 - **Friends and chat.** Add friends and family by their friend code or a link. See who has the app open, chat with words, stickers and ready phrases, and invite them straight to your table. Block and report are in every chat.
 - **Stickers at the table.** Send a sticker or a phrase during an online game. Don't want them? Switch other people's off in Settings.
+- **Your turn, clearly.** Online, a clock runs round the player's name. If nobody rolls in time, the dice roll by themselves, and if nobody moves, the computer does.
 - **Nobody to play with?** Play against the computer: Easy, Medium or Hard.
 - **Learn in a minute.** Short lessons for 12 Beads and Lions & Sheep, and the full rules of every game inside the app.
 - **28 sets of dice.** Crystal, metal, stone, truck art, ajrak and more. They tumble and bounce, and each kind has its own sound. Every set rolls just as fairly.
