@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/screens.png" alt="Ludo Nights screens: the home page, a game of Ludo, the dice to choose from, and a won game">
+  <img src="assets/screens.png" alt="Ludo Nights screens: the home page, choosing how to play, a game of Ludo, and choosing who plays">
 </p>
 
 ## The games
@@ -34,7 +34,8 @@
 - **Your turn, clearly.** Online, a clock runs round the player's name. If nobody rolls in time, the dice roll by themselves, and if nobody moves, the computer does.
 - **Nobody to play with?** Play against the computer: Easy, Medium or Hard.
 - **Learn in a minute.** Short lessons for 12 Beads and Lions & Sheep, and the full rules of every game inside the app.
-- **28 sets of dice.** Crystal, metal, stone, truck art, ajrak and more. They tumble and bounce, and each kind has its own sound. Every set rolls just as fairly.
+- **28 sets of dice.** Crystal, metal, stone, truck art, ajrak and more. They tumble and bounce, and each kind sounds like what it's made of: wood knocks, metal rings, crystal tinkles. Every set rolls just as fairly.
+- **Everyone rolls their own.** At the table you see and hear the dice each player chose. Change yours in the middle of a game from the menu.
 - **Six looks.** City night, Garden, Royal, Chalk, Desert and Ocean change the whole app.
 - **A face for everyone.** Choose one of 32 pictures and a frame, or use your own photo. Your photo never leaves your phone; in online games the others see the drawn picture.
 - **Set it up your way.** Loudness, dice sound, speed, bigger text, signs on the pieces if some colours look alike, and less movement.
