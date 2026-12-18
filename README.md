@@ -36,7 +36,7 @@
 - **Learn in a minute.** Short lessons for 12 Beads and Lions & Sheep, and the full rules of every game inside the app.
 - **28 sets of dice.** Crystal, metal, stone, truck art, ajrak and more. They tumble and bounce, and each kind sounds like what it's made of: wood knocks, metal rings, crystal tinkles. Every set rolls just as fairly.
 - **Everyone rolls their own.** At the table you see and hear the dice each player chose. Change yours in the middle of a game from the menu.
-- **Six looks.** City night, Garden, Royal, Chalk, Desert and Ocean change the whole app.
+- **Six looks.** City night, Desert and Ocean bring the calm Moonlit style to every page; Garden, Royal and Chalk keep their own.
 - **A face for everyone.** Choose one of 32 pictures and a frame, or use your own photo. Your photo never leaves your phone; in online games the others see the drawn picture.
 - **Set it up your way.** Loudness, dice sound, speed, bigger text, signs on the pieces if some colours look alike, and less movement.
 - **Your numbers.** Games, wins and your best run, for each game.
@@ -56,4 +56,4 @@ Needs Android 7 or newer. New versions show up in the app and install over the o
 
 ## Coming next
 
-Sign in with Google to keep your friends on a new phone, notices while the app is closed, and more languages.
+Chests and elite dice won in online Ludo, team games (two against two), quick games with whoever is online, sign in with Google to keep your friends on a new phone, and more languages.
