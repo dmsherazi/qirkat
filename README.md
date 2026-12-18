@@ -35,6 +35,7 @@
 - **Nobody to play with?** Play against the computer: Easy, Medium or Hard.
 - **Learn in a minute.** Short lessons for 12 Beads and Lions & Sheep, and the full rules of every game inside the app.
 - **28 sets of dice.** Crystal, metal, stone, truck art, ajrak and more. They tumble and bounce, and each kind sounds like what it's made of: wood knocks, metal rings, crystal tinkles. Every set rolls just as fairly.
+- **Chests and elite dice.** Cut someone's piece in an online game for XP. Every 50 XP opens a chest, which holds faces of six elite dice: Aurora, Royal amethyst, Diamond, Phoenix, Black gold and Peacock. Win all six faces of one and it's yours to roll.
 - **Everyone rolls their own.** At the table you see and hear the dice each player chose. Change yours in the middle of a game from the menu.
 - **Six looks.** City night, Desert and Ocean bring the calm Moonlit style to every page; Garden, Royal and Chalk keep their own.
 - **A face for everyone.** Choose one of 32 pictures and a frame, or use your own photo. Your photo never leaves your phone; in online games the others see the drawn picture.
@@ -56,4 +57,4 @@ Needs Android 7 or newer. New versions show up in the app and install over the o
 
 ## Coming next
 
-Chests and elite dice won in online Ludo, team games (two against two), quick games with whoever is online, sign in with Google to keep your friends on a new phone, and more languages.
+Team games (two against two), quick games with whoever is online, sign in with Google to keep your friends on a new phone, and more languages.
