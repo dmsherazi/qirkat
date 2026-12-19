@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/screens.png" alt="Ludo Nights screens: the home page, choosing how to play, a game of Ludo, and choosing who plays">
+  <img src="assets/screens.png" alt="Ludo Nights screens: the lobby, choosing how to play Lions &amp; Sheep, a won game of Ludo, and choosing who plays">
 </p>
 
 ## The games
@@ -27,11 +27,12 @@
 
 ## Why you'll like it
 
+- **One tap to play.** The lobby puts a game of Ludo online up front. Swipe for teams, four players, a private table, one phone or the computer.
 - **Made for sitting together.** Each player has their own side of the screen, the right way up.
 - **Far apart?** Play online. Start a game, send the five-letter code or the link, and the others join. Just type a name; there's no account to make.
 - **Friends and chat.** Add friends and family by their friend code or a link. See who has the app open, chat with words, stickers and ready phrases, and invite them straight to your table. Block and report are in every chat.
 - **Stickers at the table.** Send a sticker or a phrase during an online game. Don't want them? Switch other people's off in Settings.
-- **Your turn, clearly.** Online, a clock runs round the player's name. If nobody rolls in time, the dice roll by themselves, and if nobody moves, the computer does.
+- **Your turn, clearly.** Online, a clock runs round the player's name. Tap your dice to roll. If nobody rolls within five seconds, the dice roll by themselves, and if nobody moves, the computer does.
 - **Play anyone.** Choose 2 or 4 players and the app finds you a game of Ludo online. With people you don't know, only ready phrases and stickers.
 - **Two against two.** Play Ludo in teams, green and blue against yellow and red, on one phone, against the computer or online. Partners never cut each other, and once your pieces are home you move your partner's.
 - **Nobody to play with?** Play against the computer: Easy, Medium or Hard.
@@ -39,7 +40,7 @@
 - **28 sets of dice.** Crystal, metal, stone, truck art, ajrak and more. They tumble and bounce, and each kind sounds like what it's made of: wood knocks, metal rings, crystal tinkles. Every set rolls just as fairly.
 - **Chests and elite dice.** Cut someone's piece in an online game for XP. Every 50 XP opens a chest, which holds faces of six elite dice: Aurora, Royal amethyst, Diamond, Phoenix, Black gold and Peacock. Win all six faces of one and it's yours to roll.
 - **Everyone rolls their own.** At the table you see and hear the dice each player chose. Change yours in the middle of a game from the menu.
-- **Six looks.** City night, Desert and Ocean bring the calm Moonlit style to every page; Garden, Royal and Chalk keep their own.
+- **Six boards.** City night, Garden, Royal, Chalk, Desert and Ocean each bring their own board and pieces, and every page wears the same bright royal blue.
 - **A face for everyone.** Choose one of 32 pictures and a frame, or use your own photo. Your photo never leaves your phone; in online games the others see the drawn picture.
 - **Set it up your way.** Loudness, dice sound, speed, bigger text, signs on the pieces if some colours look alike, and less movement.
 - **Your numbers.** Games, wins and your best run, for each game.
