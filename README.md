@@ -5,7 +5,7 @@
 <h1 align="center">Ludo Nights</h1>
 
 <p align="center">
-  <b>Ludo, with 12 Beads and Lions &amp; Sheep beside it.</b><br>
+  <b>Ludo, with 12 Beads, Lions &amp; Sheep, Tic Tac Toe and Impostor beside it.</b><br>
   Play face to face on one phone, online with friends and family, or against the computer. No ads.
 </p>
 
@@ -25,6 +25,14 @@
 
 **Lions & Sheep** (sher bakri). Two lions against twenty sheep. A lion eats a sheep by jumping over it, one jump a turn. The sheep try to trap both lions.
 
+**Tic Tac Toe.** Face to face on one phone, against the computer (Hard never loses), or online with a friend. One game, or the best of 3 or 5.
+
+**Impostor.** A party game for 3 to 10 people, each on their own phone. Everyone gets the same secret word except one person, the impostor. Take turns giving small clues, then vote on who doesn't know the word. Caught, the impostor gets one guess at the word.
+
+<p align="center">
+  <img src="assets/party.png" alt="Impostor at a table of ten: clues going round, every clue in the middle for the vote, the match over with crowns for the winners; and a game of Tic Tac Toe online">
+</p>
+
 ## Why you'll like it
 
 - **One tap to play.** The lobby puts a game of Ludo online up front. Swipe for teams, four players, a private table, one phone or the computer.
@@ -32,7 +40,7 @@
 - **Far apart?** Play online. Start a game, send the five-letter code or the link, and the others join. Just type a name; there's no account to make.
 - **Friends and chat.** Add friends and family by their friend code or a link. See who has the app open, chat with words, stickers and ready phrases, and invite them straight to your table. Block and report are in every chat.
 - **Stickers at the table.** Send a sticker or a phrase during an online game. Don't want them? Switch other people's off in Settings.
-- **Your turn, clearly.** Online, a clock runs round the player's name. Tap your dice to roll. If nobody rolls within five seconds, the dice roll by themselves, and if nobody moves, the computer does.
+- **Your turn, clearly.** Online, a clock runs round the player's name. Tap your dice to roll. If nobody rolls within five seconds, the dice roll by themselves, and if nobody moves within seven, the computer does.
 - **Play anyone.** Choose 2 or 4 players and the app finds you a game of Ludo online. With people you don't know, only ready phrases and stickers.
 - **Two against two.** Play Ludo in teams, green and blue against yellow and red, on one phone, against the computer or online. Partners never cut each other, and once your pieces are home you move your partner's.
 - **Nobody to play with?** Play against the computer: Easy, Medium or Hard.
