@@ -33,9 +33,16 @@
   <img src="assets/party.png" alt="Impostor at a table of ten: clues going round, every clue in the middle for the vote, the match over with crowns for the winners; and a game of Tic Tac Toe online">
 </p>
 
+**Two styles.** Arcade in royal blue, or Dusk: warm plum pages and a sunset over palaces. Choose in Settings → Looks.
+
+<p align="center">
+  <img src="assets/dusk.png" alt="The Dusk style: the home page with every game along the top and Ludo large, Lions and Sheep picked, the ways to play Ludo, and a game of Ludo">
+</p>
+
 ## Why you'll like it
 
 - **Pick a game, then how to play.** Tap Ludo for anyone online (2 or 4 players), two against two, a private table, one phone or the computer.
+- **Two styles.** Arcade in royal blue, or Dusk: warm plum pages, a sunset over palaces, and a home page with every game along the top and one button to play.
 - **Made for sitting together.** Each player has their own side of the screen, the right way up.
 - **Far apart?** Play online. Start a game, send the five-letter code or the link, and the others join. Just type a name; there's no account to make.
 - **Friends and chat.** Add friends and family by their friend code or a link. See who has the app open, chat with words, stickers and ready phrases, and invite them straight to your table. At the table, say a sticker or phrase to everyone or to one player. Block and report are in every chat.
