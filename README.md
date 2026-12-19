@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/screens.png" alt="Ludo Nights screens: the lobby, choosing how to play Lions &amp; Sheep, a won game of Ludo, and choosing who plays">
+  <img src="assets/screens.png" alt="Ludo Nights screens: the lobby, choosing how to play Ludo, a won game of Ludo, and choosing who plays">
 </p>
 
 ## The games
@@ -35,10 +35,10 @@
 
 ## Why you'll like it
 
-- **One tap to play.** The lobby puts a game of Ludo online up front. Swipe for teams, four players, a private table, one phone or the computer.
+- **Pick a game, then how to play.** Tap Ludo for anyone online (2 or 4 players), two against two, a private table, one phone or the computer.
 - **Made for sitting together.** Each player has their own side of the screen, the right way up.
 - **Far apart?** Play online. Start a game, send the five-letter code or the link, and the others join. Just type a name; there's no account to make.
-- **Friends and chat.** Add friends and family by their friend code or a link. See who has the app open, chat with words, stickers and ready phrases, and invite them straight to your table. Block and report are in every chat.
+- **Friends and chat.** Add friends and family by their friend code or a link. See who has the app open, chat with words, stickers and ready phrases, and invite them straight to your table. At the table, say a sticker or phrase to everyone or to one player. Block and report are in every chat.
 - **Stickers at the table.** Send a sticker or a phrase during an online game. Don't want them? Switch other people's off in Settings.
 - **Your turn, clearly.** Online, a clock runs round the player's name. Tap your dice to roll. If nobody rolls within five seconds, the dice roll by themselves, and if nobody moves within seven, the computer does.
 - **Play anyone.** Choose 2 or 4 players and the app finds you a game of Ludo online. With people you don't know, only ready phrases and stickers.
