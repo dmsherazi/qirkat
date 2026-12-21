@@ -27,10 +27,10 @@
 
 **Tic Tac Toe.** Face to face on one phone, against the computer (Hard never loses), or online with a friend. One game, or the best of 3 or 5.
 
-**Impostor.** A party game for 3 to 10 people, each on their own phone. Everyone gets the same secret word except one person, the impostor. Take turns giving small clues, then vote on who doesn't know the word. Caught, the impostor gets one guess at the word.
+**Impostor.** A party game for 3 to 10 people, each on their own phone. Everyone gets the same secret word except one person, the impostor. Take turns giving small clues: a clue somebody already gave isn't taken, even misspelt, and every clue so far stays on the board. Then pick the impostor on the ballot. Caught, the impostor gets one guess at the word.
 
 <p align="center">
-  <img src="assets/party.png" alt="Impostor at a table of ten: clues going round, every clue in the middle for the vote, the match over with crowns for the winners; and a game of Tic Tac Toe online">
+  <img src="assets/party.png" alt="Impostor: your turn with every clue so far on the board, the ballot with everyone's clues, and the impostor caught; and a game of Tic Tac Toe online">
 </p>
 
 **Two styles.** Arcade in royal blue, or Dusk: warm plum pages and a sunset over palaces. Choose in Settings → Looks.
@@ -46,7 +46,7 @@
 - **Made for sitting together.** Each player has their own side of the screen, the right way up.
 - **Far apart?** Play online. Start a game, send the five-letter code or the link, and the others join. Just type a name; there's no account to make.
 - **Friends and chat.** Add friends and family by their friend code or a link. See who has the app open, chat with words, stickers and ready phrases, and invite them straight to your table. At the table, say a sticker or phrase to everyone or to one player. Block and report are in every chat.
-- **Stickers at the table.** Send a sticker or a phrase during an online game. Don't want them? Switch other people's off in Settings.
+- **Stickers at the table.** Send one during an online game. Don't want them? Switch other people's off in Settings.
 - **Your turn, clearly.** Online, a clock runs round the player's name. Tap your dice to roll. If nobody rolls within five seconds, the dice roll by themselves, and if nobody moves within seven, the computer does.
 - **Play anyone.** Choose 2 or 4 players and the app finds you a game of Ludo online. With people you don't know, only ready phrases and stickers.
 - **Two against two.** Play Ludo in teams, green and blue against yellow and red, on one phone, against the computer or online. Partners never cut each other, and once your pieces are home you move your partner's.
@@ -56,12 +56,12 @@
 - **Chests and elite dice.** Cut someone's piece in an online game for XP. Every 50 XP opens a chest, which holds faces of six elite dice: Aurora, Royal amethyst, Diamond, Phoenix, Black gold and Peacock. Win all six faces of one and it's yours to roll.
 - **Everyone rolls their own.** At the table you see and hear the dice each player chose. Change yours in the middle of a game from the menu.
 - **Six boards.** City night, Garden, Royal, Chalk, Desert and Ocean each bring their own board and pieces, and every page wears the same bright royal blue.
-- **A face for everyone.** Choose one of 32 pictures and a frame, or use your own photo. Your photo never leaves your phone; in online games the others see the drawn picture.
+- **A face for everyone.** Choose one of 32 pictures and a frame, or use your own photo. Friends, and people at a private table with you, see your photo. Strangers only ever see the drawn picture.
 - **Set it up your way.** Loudness, dice sound, speed, bigger text, signs on the pieces if some colours look alike, and less movement.
 - **Your numbers.** Games, wins and your best run, for each game.
-- **Pick up where you left off.** Your game is saved after every move and every roll.
+- **Pick up where you left off.** Your game is saved after every move and every roll. The home page says how old it is, and lets you throw it away.
 - **Plays offline too.** The internet is only needed for online games and to check for a new version.
-- **Private.** Nothing is collected unless you play online. Then your name, picture and moves go to the game server so the others can see them, and they're deleted 7 days after the last move. Friends see only your name, picture and friend code, chats are kept for 30 days, and you can delete your account in Settings.
+- **Private.** Nothing is collected unless you play online. Then your name, picture and moves go to the game server so the others can see them, and a table is deleted 2 days after anyone was last at it. If you choose a photo of your own, a small copy goes to the server for your friends and private tables until you change or remove it. Friends see only your name, picture and friend code, chats are kept for 30 days, and you can delete your account in Settings; one that nobody has used for a year deletes itself.
 
 ## Install
 
