@@ -39,6 +39,12 @@
   <img src="assets/dusk.png" alt="The Dusk style: the home page with every game along the top and Ludo large, Lions and Sheep picked, the ways to play Ludo, and a game of Ludo">
 </p>
 
+**New in 1.14:** a weekly league, quick Ludo and a clearer Impostor.
+
+<p align="center">
+  <img src="assets/new.png" alt="The weekly league with its prizes, a game of quick Ludo with one piece out, the Impostor waiting room with how to play, and the impostor caught">
+</p>
+
 ## Why you'll like it
 
 - **Pick a game, then how to play.** Tap Ludo for anyone online (2 or 4 players), two against two, a private table, one phone or the computer.
@@ -50,6 +56,9 @@
 - **Your turn, clearly.** Online, a clock runs round the player's name. Tap your dice to roll. If nobody rolls within five seconds, the dice roll by themselves, and if nobody moves within seven, the computer does.
 - **Play anyone.** Choose 2 or 4 players and the app finds you a game of Ludo online. With people you don't know, only ready phrases and stickers.
 - **Two against two.** Play Ludo in teams, green and blue against yellow and red, on one phone, against the computer or online. Partners never cut each other, and once your pieces are home you move your partner's.
+- **Quick Ludo.** One piece is out from the start, and the first to bring two home wins. A little over half as long as a full game.
+- **A league every week.** Finish online games for points, in a group of up to 30. The first ten win gems or coins, and the best move up from Bronze towards Diamond.
+- **Never miss a friend.** Turn on notifications to hear when a friend writes or asks you to play while the app is closed.
 - **Nobody to play with?** Play against the computer: Easy, Medium or Hard.
 - **Learn in a minute.** Short lessons for 12 Beads and Lions & Sheep, and the full rules of every game inside the app.
 - **28 sets of dice, free.** Crystal, metal, stone, truck art, ajrak and more. They're thrown in from the side, tumble and bounce, and each kind sounds like what it's made of: wood knocks, metal rings, crystal tinkles. Every set rolls just as fairly.
@@ -57,12 +66,12 @@
 - **Coins, gems and a shop.** Finish games to earn coins, and win online for gems. A gift waits every day, with three small missions. Spend them on 12 more sets of dice, 7 frames for your picture and 2 boards. No real money anywhere, and nothing in the shop makes anyone play better.
 - **Everyone rolls their own.** At the table you see and hear the dice each player chose. Change yours in the middle of a game from the menu.
 - **Six boards, and two in the shop.** City night, Garden, Royal, Chalk, Desert and Ocean each bring their own board and pieces. Rose court and Star palace also bring their own evening sky.
-- **A face for everyone.** Choose one of 32 pictures and a frame, or use your own photo. Friends, and people at a private table with you, see your photo. Strangers only ever see the drawn picture.
+- **A face for everyone.** Choose one of 32 pictures and a frame, or use your own photo. Friends, and people at a private table with you, see your photo. Strangers only ever see the drawn picture. Tap anyone's photo to hide or report it.
 - **Set it up your way.** Loudness, dice sound, speed, bigger text, signs on the pieces if some colours look alike, and less movement.
 - **Your numbers.** Games, wins and your best run, for each game.
 - **Pick up where you left off.** Your game is saved after every move and every roll. The home page says how old it is, and lets you throw it away.
 - **Plays offline too.** The internet is only needed for online games and to check for a new version.
-- **Private.** Nothing is collected unless you play online. Then your name, picture and moves go to the game server so the others can see them, and a table is deleted 2 days after anyone was last at it. Going online or opening the shop makes a friends account, with no questions asked; your results, coins and gems are kept with it. If you choose a photo of your own, a small copy goes to the server for your friends and private tables until you change or remove it. Friends see only your name, picture and friend code, chats are kept for 30 days, and you can delete your account in Settings; one that nobody has used for a year deletes itself.
+- **Private.** Nothing is collected unless you play online. Then your name, picture and moves go to the game server so the others can see them, and a table is deleted 2 days after anyone was last at it. Going online or opening the shop or the league makes a friends account, with no questions asked. Your results, coins and gems are kept with it, and signing in with Google keeps it on a new phone. People in your league group see your name, picture and points. If you choose a photo of your own, a small copy goes to the server for your friends and private tables until you change or remove it. Friends see only your name, picture and friend code, chats are kept for 30 days, and you can delete your account in Settings; one that nobody has used for a year deletes itself.
 
 ## Install
 
@@ -76,4 +85,4 @@ Needs Android 7 or newer. New versions show up in the app and install over the o
 
 ## Coming next
 
-More to come, sign in with Google to keep your friends on a new phone, and more languages.
+Tournaments, a Ramadan evening, and more languages.
