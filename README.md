@@ -68,7 +68,7 @@
 - **Coins, gems and a shop.** Finish games to earn coins, and win online for gems. A gift waits every day, with three small missions. Spend them on 12 more sets of dice, 7 frames for your picture and 2 boards. No real money anywhere, and nothing in the shop makes anyone play better.
 - **Everyone rolls their own.** At the table you see and hear the dice each player chose. Change yours in the middle of a game from the menu.
 - **Six boards, and two in the shop.** City night, Garden, Royal, Chalk, Desert and Ocean each bring their own board and pieces. Rose court and Star palace also bring their own evening sky.
-- **A face for everyone.** Choose one of 32 pictures and a frame, or use your own photo. Friends, and people at a private table with you, see your photo. Strangers only ever see the drawn picture. Tap anyone's picture to hide a photo, or to report a photo or a name.
+- **A face for everyone.** Choose one of 32 pictures and a frame, or use your own photo. Friends, and people at a private table with you, see your photo. Strangers only ever see the drawn picture. Tap anyone's picture to block them, or to report a photo or a name.
 - **Set it up your way.** Loudness, dice sound, speed, bigger text, signs on the pieces if some colours look alike, and less movement.
 - **Your numbers.** Games, wins and your best run, for each game.
 - **Pick up where you left off.** Your game is saved after every move and every roll. The home page says how old it is, and lets you throw it away.
