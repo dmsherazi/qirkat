@@ -27,7 +27,7 @@
 
 **Tic Tac Toe.** Face to face on one phone, against the computer (Hard never loses), or online with a friend. One game, or the best of 3 or 5.
 
-**Impostor.** A party game for 3 to 10 people, each on their own phone. Everyone gets the same secret word except one person, the impostor. Take turns giving small clues: a clue somebody already gave isn't taken, even misspelt, and every clue so far stays on the board. Then pick the impostor on the ballot. Caught, the impostor gets one guess at the word.
+**Impostor.** A party game for 3 to 10 people, each on their own phone. Everyone gets the same secret word except one person, the impostor. Take turns giving small clues: a clue somebody already gave isn't taken, even misspelt, and every clue so far stays on the board. Then pick the impostor on the ballot. Caught, the impostor has lost. Whoever gets away must guess the word to win.
 
 <p align="center">
   <img src="assets/party.png" alt="Impostor: your turn with every clue so far on the board, the ballot with everyone's clues, and the impostor caught; and a game of Tic Tac Toe online">
