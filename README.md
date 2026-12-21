@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/screens.png" alt="Ludo Nights screens: the lobby, choosing how to play Ludo, a won game of Ludo, and choosing who plays">
+  <img src="assets/screens.png" alt="Ludo Nights screens: the lobby with coins and gems, dice rolling in Ludo, a jump in 12 Beads, the dice in the shop, and the winner page">
 </p>
 
 ## The games
@@ -44,7 +44,7 @@
 - **Pick a game, then how to play.** Tap Ludo for anyone online (2 or 4 players), two against two, a private table, one phone or the computer.
 - **Two styles.** Arcade in royal blue, or Dusk: warm plum pages, a sunset over palaces, and a home page with every game along the top and one button to play.
 - **Made for sitting together.** Each player has their own side of the screen, the right way up.
-- **Far apart?** Play online. Start a game, send the five-letter code or the link, and the others join. Just type a name; there's no account to make.
+- **Far apart?** Play online. Start a game, send the five-letter code or the link, and the others join. Just type a name; there are no forms to fill in.
 - **Friends and chat.** Add friends and family by their friend code or a link. See who has the app open, chat with words, stickers and ready phrases, and invite them straight to your table. At the table, say a sticker or phrase to everyone or to one player. Block and report are in every chat.
 - **Stickers at the table.** Send one during an online game. Don't want them? Switch other people's off in Settings.
 - **Your turn, clearly.** Online, a clock runs round the player's name. Tap your dice to roll. If nobody rolls within five seconds, the dice roll by themselves, and if nobody moves within seven, the computer does.
@@ -52,16 +52,17 @@
 - **Two against two.** Play Ludo in teams, green and blue against yellow and red, on one phone, against the computer or online. Partners never cut each other, and once your pieces are home you move your partner's.
 - **Nobody to play with?** Play against the computer: Easy, Medium or Hard.
 - **Learn in a minute.** Short lessons for 12 Beads and Lions & Sheep, and the full rules of every game inside the app.
-- **28 sets of dice.** Crystal, metal, stone, truck art, ajrak and more. They tumble and bounce, and each kind sounds like what it's made of: wood knocks, metal rings, crystal tinkles. Every set rolls just as fairly.
+- **28 sets of dice, free.** Crystal, metal, stone, truck art, ajrak and more. They're thrown in from the side, tumble and bounce, and each kind sounds like what it's made of: wood knocks, metal rings, crystal tinkles. Every set rolls just as fairly.
 - **Chests and elite dice.** Cut someone's piece in an online game for XP. Every 50 XP opens a chest, which holds faces of six elite dice: Aurora, Royal amethyst, Diamond, Phoenix, Black gold and Peacock. Win all six faces of one and it's yours to roll.
+- **Coins, gems and a shop.** Finish games to earn coins, and win online for gems. A gift waits every day, with three small missions. Spend them on 12 more sets of dice, 7 frames for your picture and 2 boards. No real money anywhere, and nothing in the shop makes anyone play better.
 - **Everyone rolls their own.** At the table you see and hear the dice each player chose. Change yours in the middle of a game from the menu.
-- **Six boards.** City night, Garden, Royal, Chalk, Desert and Ocean each bring their own board and pieces, and every page wears the same bright royal blue.
+- **Six boards, and two in the shop.** City night, Garden, Royal, Chalk, Desert and Ocean each bring their own board and pieces. Rose court and Star palace also bring their own evening sky.
 - **A face for everyone.** Choose one of 32 pictures and a frame, or use your own photo. Friends, and people at a private table with you, see your photo. Strangers only ever see the drawn picture.
 - **Set it up your way.** Loudness, dice sound, speed, bigger text, signs on the pieces if some colours look alike, and less movement.
 - **Your numbers.** Games, wins and your best run, for each game.
 - **Pick up where you left off.** Your game is saved after every move and every roll. The home page says how old it is, and lets you throw it away.
 - **Plays offline too.** The internet is only needed for online games and to check for a new version.
-- **Private.** Nothing is collected unless you play online. Then your name, picture and moves go to the game server so the others can see them, and a table is deleted 2 days after anyone was last at it. If you choose a photo of your own, a small copy goes to the server for your friends and private tables until you change or remove it. Friends see only your name, picture and friend code, chats are kept for 30 days, and you can delete your account in Settings; one that nobody has used for a year deletes itself.
+- **Private.** Nothing is collected unless you play online. Then your name, picture and moves go to the game server so the others can see them, and a table is deleted 2 days after anyone was last at it. Going online or opening the shop makes a friends account, with no questions asked; your results, coins and gems are kept with it. If you choose a photo of your own, a small copy goes to the server for your friends and private tables until you change or remove it. Friends see only your name, picture and friend code, chats are kept for 30 days, and you can delete your account in Settings; one that nobody has used for a year deletes itself.
 
 ## Install
 
