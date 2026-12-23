@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Ludo, with 12 Beads, Lions &amp; Sheep, Tic Tac Toe and Impostor beside it.</b><br>
-  Play face to face on one phone, online with friends and family, or against the computer. No ads.
+  Play face to face on one phone, online with friends and family, or against the computer. No ads. In English, Urdu, Pashto and Arabic.
 </p>
 
 <p align="center">
@@ -87,4 +87,4 @@ Needs Android 7 or newer. New versions show up in the app and install over the o
 
 ## Coming next
 
-Google Play, and more languages.
+Google Play.
