@@ -19,7 +19,7 @@
 
 ## The games
 
-**Ludo.** Two to four players, and the computer can take any seat. House rules: cut at least one piece before you can go home, pairs are safe but don't block the way, three sixes in a row lose your turn, and a six you can't use ends it.
+**Ludo.** Two to four players, or six on a six-sided board, and the computer can take any seat. Teams of two against two, or three against three. House rules: cut at least one piece before you can go home, pairs don't block the way and are cut only by another pair, three sixes in a row lose your turn, and a six you can't use ends it.
 
 **12 Beads** (bara goti). Twelve beads each. Jump over the other player's beads to take them, and keep jumping while you can.
 
@@ -87,4 +87,4 @@ Needs Android 7 or newer. New versions show up in the app and install over the o
 
 ## Coming next
 
-Ludo for six players, and Google Play.
+Collectable themed dice, and Google Play.
